@@ -3,23 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Into the Wild Expeditions | Africa Overland Safari & Wildlife Filming</title>
-<meta name="description" content="Small-group overland expeditions across Africa led by wildlife filmmakers with 35 years in the field. Namibia, Botswana & beyond. Maximum 8 guests. Join the waitlist.">
+<title>Botswana Self-Drive Safari 2027 | Into the Wild Expeditions</title>
+<meta name="description" content="Botswana, August–September 2027. An 18–21 day self-drive 4x4 expedition hosted by wildlife filmmakers. 8 seats. The waitlist is open.">
 <meta name="keywords" content="Africa overland expedition, Namibia safari, Botswana safari, wildlife filming expedition, small group safari Africa, adventure travel Africa, rooftop tent safari, self drive Namibia, wildlife photography tour Africa, Into the Wild Expeditions">
 <meta name="author" content="Into the Wild Expeditions">
 <meta name="robots" content="index, follow">
+<link rel="canonical" href="https://intothewildafrica.com/">
 
 <!-- Open Graph (for sharing on social media) -->
-<meta property="og:title" content="Into the Wild Expeditions | Africa Overland Safari">
-<meta property="og:description" content="Small-group overland expeditions led by wildlife filmmakers. Namibia, Botswana & beyond. Max 8 guests. Join the waitlist.">
+<meta property="og:title" content="Botswana 2027: 8 seats, waitlist open | Into the Wild Expeditions">
+<meta property="og:description" content="A self-drive 4x4 expedition through Botswana, August–September 2027, hosted by wildlife filmmakers. Join the waitlist.">
 <meta property="og:image" content="https://intothewildafrika.github.io/intothewildexpeditions/ogimage.png">
 <meta property="og:url" content="https://intothewildafrica.com">
 <meta property="og:type" content="website">
 
 <!-- Twitter/X Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Into the Wild Expeditions | Africa Overland Safari">
-<meta name="twitter:description" content="Small-group overland expeditions led by wildlife filmmakers. Namibia, Botswana & beyond.">
+<meta name="twitter:title" content="Botswana 2027: 8 seats, waitlist open | Into the Wild Expeditions">
+<meta name="twitter:description" content="A self-drive 4x4 expedition through Botswana, August–September 2027, hosted by wildlife filmmakers. Join the waitlist.">
 <meta name="twitter:image" content="https://intothewildafrika.github.io/intothewildexpeditions/ogimage.png">
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="shortcut icon" href="/favicon.ico">
@@ -432,6 +433,102 @@
     text-transform: uppercase;
   }
 
+  .trip-block.botswana { border-color: rgba(242,201,76,0.4); }
+  .trip-block.botswana::after { content: '2027'; }
+  .trip-block.past::after { display: none; }
+
+  .open-badge {
+    display: inline-block;
+    background: var(--yellow);
+    color: var(--black);
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 0.15em;
+    font-size: 1rem;
+    padding: 0.2rem 0.8rem;
+    margin-bottom: 1rem;
+  }
+
+  .trip-points {
+    list-style: none;
+    margin: 0 0 2rem;
+    padding: 0;
+    max-width: 600px;
+  }
+  .trip-points li {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    font-weight: 300;
+    padding: 0.35rem 0 0.35rem 1.4rem;
+    position: relative;
+    opacity: 0.8;
+  }
+  .trip-points li::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 0.95rem;
+    width: 0.7rem; height: 2px;
+    background: var(--yellow);
+  }
+
+  .series-band {
+    margin-top: 1rem;
+    padding: clamp(1.5rem, 4vw, 2.5rem);
+    background: var(--yellow);
+    color: var(--black);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.2rem;
+  }
+  .series-band h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(1.8rem, 5vw, 2.6rem);
+    line-height: 1;
+    margin-bottom: 0.4rem;
+  }
+  .series-band p { font-size: 0.95rem; line-height: 1.5; max-width: 520px; }
+  .series-band a {
+    background: var(--black);
+    color: var(--yellow);
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.1rem;
+    letter-spacing: 0.15em;
+    padding: 0.9rem 2rem;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .btn-trip {
+    display: inline-block;
+    background: var(--yellow);
+    color: var(--black);
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.2rem;
+    letter-spacing: 0.15em;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    text-align: center;
+  }
+  .btn-trip:hover { background: #ffd865; }
+  .trip-note { font-size: 0.85rem; line-height: 1.6; opacity: 0.65; max-width: 600px; margin-top: 1.2rem; }
+  .route-title {
+    display: block;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    opacity: 0.7;
+    margin-bottom: 0.7rem;
+  }
+  .botswana .trip-desc { opacity: 0.85; font-size: 1.05rem; }
+  section.follows { padding-top: 0; }
+  .past .sold-out-stamp { top: 3.5rem; left: auto; right: 2.5rem; transform: rotate(-8deg); font-size: 3.4rem; }
+  @media (max-width: 960px) {
+    .trip-block::after { display: none; }
+    .past .sold-out-stamp { position: static; display: inline-block; transform: rotate(-4deg); font-size: 2.4rem; border-width: 4px; margin: 0.3rem 0 1.4rem; }
+  }
+
   /* ── FORM ── */
   .form-section {
     background: var(--dark);
@@ -669,12 +766,12 @@
     </div>
   </div>
 
-  <a href="#waitlist" style="display:inline-block; background:var(--yellow); color:var(--black); font-family:'Bebas Neue',sans-serif; font-size:1.2rem; letter-spacing:0.2em; padding:1rem 2.5rem; text-decoration:none; transition:transform 0.2s; z-index:2; margin-bottom:2rem;"
+  <a href="#waitlist" data-trip="botswana-2027" style="display:inline-block; background:var(--yellow); color:var(--black); font-family:'Bebas Neue',sans-serif; font-size:1.2rem; letter-spacing:0.2em; padding:1rem 2.5rem; text-decoration:none; transition:transform 0.2s; z-index:2; margin-bottom:2rem;"
      onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='none'">
-    Join the Waitlist
+    Join the Botswana Waitlist
   </a>
 
-  <p class="hero-tagline">Africa · Botswana · Namibia · Beyond</p>
+  <p class="hero-tagline">Next up · Botswana · Aug–Sept 2027</p>
   <h1 class="hero-headline">The Wild<br>Is Calling</h1>
   <p class="hero-sub">Small-group overland expeditions led by wildlife filmmakers. Maximum 8 guests. Africa, the way it was meant to be experienced.</p>
 
@@ -687,7 +784,7 @@
 <!-- ══ STATS ══ -->
 <div class="stats" style="background: transparent;">
   <div class="stat">
-    <span class="num">48K+</span>
+    <span class="num">51K+</span>
     <span class="desc">YouTube Followers</span>
   </div>
   <div class="stat">
@@ -703,6 +800,94 @@
     <span class="desc">Countries · One Journey</span>
   </div>
 </div>
+
+<div class="divider"></div>
+
+<!-- ══ BOTSWANA TRIP ══ -->
+<section id="botswana">
+  <span class="section-label">Next Expedition · August–September 2027</span>
+  <div class="trip-block botswana">
+    <div class="open-badge">Waitlist open · 8 seats</div>
+    <h2>Next Stop<br><span>Botswana</span></h2>
+
+    <div class="trip-meta">
+      <div class="trip-meta-item"><span class="label">When</span><span class="value">Aug–Sept 2027</span></div>
+      <div class="trip-meta-item"><span class="label">Duration</span><span class="value">18–21 Days</span></div>
+      <div class="trip-meta-item"><span class="label">Group Size</span><span class="value">8 Seats</span></div>
+      <div class="trip-meta-item"><span class="label">Style</span><span class="value">Self-Drive 4x4</span></div>
+    </div>
+
+    <p class="trip-desc">
+      Late in the dry season, the bush thins out and the animals come to the water.
+      Elephant herds crowd the Chobe River. The Okavango spreads its channels into the Kalahari sand.
+      Lions call after dark, and you hear them from a rooftop tent.
+    </p>
+
+    <ul class="trip-points">
+      <li>You drive: a kitted 4x4 double cab with a rooftop tent</li>
+      <li>Hosted by wildlife filmmakers Brendan and Wally</li>
+      <li>A cook and camp manager on the road with us, so the fire is lit when you pull in</li>
+      <li>One small convoy, with time to sit still at a sighting</li>
+    </ul>
+
+    <span class="route-title">The route we're building</span>
+    <div class="route-list">
+      <span class="route-tag">Windhoek</span>
+      <span class="route-tag">Maun</span>
+      <span class="route-tag">Moremi</span>
+      <span class="route-tag">Khwai</span>
+      <span class="route-tag">Savuti</span>
+      <span class="route-tag">Chobe</span>
+      <span class="route-tag">Caprivi</span>
+      <span class="route-tag">Etosha</span>
+    </div>
+
+    <a href="#waitlist" data-trip="botswana-2027" class="btn-trip">Join the Botswana Waitlist</a>
+    <p class="trip-note">The waitlist gets dates, route and pricing first. Joining costs nothing and doesn't commit you. Dates, route and crew are subject to confirmation.</p>
+  </div>
+</section>
+
+<!-- ══ NAMIBIA TRIP (COMPLETED) ══ -->
+<section id="namibia" class="follows">
+  <span class="section-label">Expedition One · Completed October 2026</span>
+  <div class="trip-block past">
+    <div class="sold-out-stamp">SOLD OUT</div>
+    <h2>18 Days<br><span>Across Namibia</span></h2>
+
+    <div class="trip-meta">
+      <div class="trip-meta-item"><span class="label">When</span><span class="value">October 2026</span></div>
+      <div class="trip-meta-item"><span class="label">Duration</span><span class="value">18 Days</span></div>
+      <div class="trip-meta-item"><span class="label">Status</span><span class="value">Completed</span></div>
+      <div class="trip-meta-item"><span class="label">Style</span><span class="value">Self-Drive 4x4</span></div>
+    </div>
+
+    <p class="trip-desc">
+      Our first expedition sold out, and we ran it in October. Six 4x4s with rooftop tents,
+      from the red dunes of Sossusvlei to the rock art of Brandberg, the Himba villages
+      near Opuwo and the waterholes of Etosha. We filmed all of it.
+    </p>
+
+    <div class="route-list">
+      <span class="route-tag">Windhoek</span>
+      <span class="route-tag">Quiver Tree Forest</span>
+      <span class="route-tag">Sossusvlei</span>
+      <span class="route-tag">Swakopmund</span>
+      <span class="route-tag">Walvis Bay</span>
+      <span class="route-tag">Spitzkoppe</span>
+      <span class="route-tag">Brandberg</span>
+      <span class="route-tag">Opuwo</span>
+      <span class="route-tag">Etosha</span>
+    </div>
+  </div>
+
+  <div class="series-band">
+    <div>
+      <h3 id="seriesTitle">Watch the Namibia series</h3>
+      <p id="seriesText">Now on YouTube. See what we got up to out there, then come and do Botswana with us.</p>
+    </div>
+    <a href="https://youtube.com/@intothewildafrica" target="_blank" rel="noopener" id="seriesLink">Watch on YouTube</a>
+  </div>
+</section>
 
 <div class="divider"></div>
 
@@ -739,62 +924,11 @@
 
 <div class="divider"></div>
 
-<!-- ══ NAMIBIA TRIP ══ -->
-<section>
-  <span class="section-label">First Expedition · October 2026</span>
-  <div class="trip-block">
-    <div class="sold-out-stamp">SOLD OUT</div>
-    <h2>18 Days<br><span>Across Namibia</span></h2>
-
-    <div class="trip-meta">
-      <div class="trip-meta-item">
-        <span class="label">Departure</span>
-        <span class="value">October 2026</span>
-      </div>
-      <div class="trip-meta-item">
-        <span class="label">Duration</span>
-        <span class="value">18 Days</span>
-      </div>
-      <div class="trip-meta-item">
-        <span class="label">Group Size</span>
-        <span class="value">Max 8 Guests</span>
-      </div>
-      <div class="trip-meta-item">
-        <span class="label">Style</span>
-        <span class="value">Overland · Self-Drive</span>
-      </div>
-    </div>
-
-    <p class="trip-desc">
-      Six rooftop-tent 4x4s. One unforgettable route through the world's oldest desert, 
-      pink flamingo lagoons, ancient San rock art, Himba villages, and the vast 
-      open plains of Etosha. This is Namibia the way it was meant to be experienced.
-    </p>
-
-    <div class="route-list">
-      <span class="route-tag">Windhoek</span>
-      <span class="route-tag">Quiver Tree Forest</span>
-      <span class="route-tag">Sossusvlei</span>
-      <span class="route-tag">Swakopmund</span>
-      <span class="route-tag">Walvis Bay</span>
-      <span class="route-tag">Spitzkoppe</span>
-      <span class="route-tag">Brandberg</span>
-      <span class="route-tag">Opuwo</span>
-      <span class="route-tag">Etosha</span>
-    </div>
-
-    <a href="#waitlist" style="display:inline-block; border:1px solid var(--yellow); color:var(--yellow); font-family:'Bebas Neue',sans-serif; font-size:1.1rem; letter-spacing:0.15em; padding:0.9rem 2rem; text-decoration:none; transition:all 0.2s;"
-       onmouseover="this.style.background='var(--yellow)'; this.style.color='var(--black)'" onmouseout="this.style.background='transparent'; this.style.color='var(--yellow)'">
-      Register Your Interest
-    </a>
-  </div>
-</section>
-
 <!-- ══ WAITLIST FORM ══ -->
 <div class="form-section" id="waitlist">
   <div class="form-inner">
-    <h2>Get on the<br><span>Waitlist</span></h2>
-    <p>Spots are extremely limited. Register your interest and we'll reach out personally when bookings open — no spam, ever.</p>
+    <h2>Get on the<br><span>Botswana Waitlist</span></h2>
+    <p>Botswana has 8 seats. Leave your details and we'll contact you personally with dates, route and pricing before anyone else sees them.</p>
 
     <form class="waitlist-form" id="waitlistForm">
       <div class="form-row">
@@ -809,8 +943,8 @@
       <input type="tel" name="whatsapp" placeholder="WhatsApp Number (optional)">
       <select name="interest">
         <option value="" disabled selected>Which expedition interests you?</option>
-        <option value="namibia-2027">Namibia — 2027</option>
-        <option value="botswana-2027">Botswana — 2027</option>
+        <option value="botswana-2027">Botswana, Aug–Sept 2027</option>
+        <option value="namibia-2027">Namibia, if you run it again</option>
         <option value="2028">Any 2028 Expeditions</option>
         <option value="notify">Just notify me of all trips</option>
       </select>
@@ -821,13 +955,13 @@
         <option value="small">Small Group (3–4)</option>
         <option value="larger">Larger Group (5+)</option>
       </select>
-      <button type="submit" class="btn-submit">Claim My Spot →</button>
+      <button type="submit" class="btn-submit">Join the Waitlist</button>
       <p class="form-note">No payment required. Zero spam. We'll contact you personally.</p>
     </form>
 
     <div class="success-msg" id="successMsg">
       <h3>You're on the list 🌍</h3>
-      <p>We've received your details and will be in touch personally when spots open. In the meantime, follow along on YouTube and Instagram for expedition updates.</p>
+      <p>We've received your details and will be in touch personally with the Botswana details. In the meantime, <a href="https://youtube.com/@intothewildafrica" target="_blank" rel="noopener" style="color:var(--yellow);">watch the Namibia series on YouTube</a>.</p>
     </div>
   </div>
 </div>
@@ -887,6 +1021,19 @@
       btn.disabled = false;
     });
   });
+
+  // Trip buttons pre-select that trip in the form
+  document.querySelectorAll('[data-trip]').forEach(a => a.addEventListener('click', () => {
+    document.getElementById('waitlistForm').interest.value = a.dataset.trip;
+  }));
+
+  // Before launch day (26 Dec 2026, South African time) the series band announces the premiere.
+  // From that day on it shows the "now on YouTube" text already in the page.
+  if (Date.now() < Date.parse('2026-12-26T00:00:00+02:00')) {
+    document.getElementById('seriesTitle').textContent = 'The Namibia series starts Saturday';
+    document.getElementById('seriesText').textContent = 'Episode one lands on YouTube on 26 December. Subscribe now, see what we got up to out there, then come and do Botswana with us.';
+    document.getElementById('seriesLink').textContent = 'Subscribe on YouTube';
+  }
 
   // Fade-in on scroll
   const observer = new IntersectionObserver((entries) => {
