@@ -1029,6 +1029,41 @@
 </div>
 
 <script>
+  // Anonymous visit counting (PostHog). No cookies, and no names, emails or phone numbers are sent.
+  const visitId = Array.from(crypto.getRandomValues(new Uint8Array(16)), b => b.toString(16).padStart(2, '0')).join('');
+  function track(event, extra) {
+    try {
+      const q = new URLSearchParams(location.search);
+      let from = '';
+      try { from = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {}
+      fetch('https://eu.i.posthog.com/i/v0/e/', {
+        method: 'POST',
+        keepalive: true,
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          api_key: 'phc_AV6VFT6K984uHFbMhBg4rUzLc2NP5ASSF3uw6k4dKLsA',
+          event: event,
+          distinct_id: visitId,
+          properties: Object.assign({
+            $process_person_profile: false,
+            $current_url: location.origin + location.pathname,
+            $host: location.hostname,
+            $referring_domain: from || '$direct',
+            utm_source: q.get('utm_source') || '',
+            utm_campaign: q.get('utm_campaign') || '',
+            $device_type: innerWidth < 768 ? 'Mobile' : 'Desktop',
+            automated: !!navigator.webdriver
+          }, extra || {})
+        })
+      }).catch(() => {});
+    } catch (e) {}
+  }
+  if (location.hostname.endsWith('intothewildafrica.com')) {
+    track('$pageview');
+    document.querySelectorAll('a[href*="youtube.com"]').forEach(a => a.addEventListener('click', () => track('youtube_click')));
+    document.querySelectorAll('a[href="#waitlist"]').forEach(a => a.addEventListener('click', () => track('waitlist_button_click')));
+  }
+
   // Form submission handler
   // TO CONNECT TO MAILCHIMP: Replace this with Mailchimp's embedded form action URL
   document.getElementById('waitlistForm').addEventListener('submit', function(e) {
@@ -1061,6 +1096,7 @@
     })
     .then(response => {
       if (response.ok) {
+        track('waitlist_joined', { trip: data.interest || 'not given', group_size: data.groupSize });
         form.style.display = 'none';
         document.getElementById('successMsg').style.display = 'block';
       } else {
